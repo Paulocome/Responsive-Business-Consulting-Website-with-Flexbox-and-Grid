@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTECS - Connect to Success</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <h1>GTECS</h1>
+        <p>Connect to Success</p>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Us -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>About GTECS</h2>
+            <p>
+                GTECS is a business consulting firm dedicated to turning challenges into opportunities, providing tailored services to meet the dynamic needs of our clients in Management, Finance, Accounting, and Procurement.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="grid-section">
+        <h2>Our Services</h2>
+        <div class="grid-item">
+            <h3>Strategic Management</h3>
+            <p>Consulting in Management, Quality, and Project Planning.</p>
+        </div>
+        <div class="grid-item">
+            <h3>Finance & Accounting</h3>
+            <p>Complete services in accounting, auditing, and financial analysis.</p>
+        </div>
+        <div class="grid-item">
+            <h3>Procurement & Purchasing</h3>
+            <p>Management of acquisitions, contracts, and service brokerage.</p>
+        </div>
+        <div class="grid-item">
+            <h3>Training & Development</h3>
+            <p>Courses and workshops in management, leadership, and professional development.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="flex-section">
+        <div class="flex-item">
+            <h3>Contact Us</h3>
+            <p>Email: info@gtecs.co.mz</p>
+            <p>Phone: +258 84 000 0000</p>
+        </div>
+        <div class="flex-item">
+            <h3>Location</h3>
+            <p>Maputo, Mozambique</p>
+            <p>Address: Avenida da Independência, No. 123</p>
+        </div>
+        <div class="flex-item">
+            <h3>Social Media</h3>
+            <p>Facebook | LinkedIn | Instagram</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2025 GTECS. All rights reserved.</p>
+    </footer>
+</body>
+</html>
